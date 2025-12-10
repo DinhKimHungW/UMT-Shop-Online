@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">UMT Shop &amp; Canteen</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone</string>
+    <string name="address">Address</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="checkout">Check Out</string>
+    <string name="place_order">Place Order</string>
+</resources>

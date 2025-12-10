@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "635045068984",
+    "project_id": "umt-shop",
+    "storage_bucket": "umt-shop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635045068984:android:fcb4b3b49ec022ed25b44d",
+        "android_client_info": {
+          "package_name": "com.example.umt_shop_online"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "635045068984-jpe848ilimo5cgr0kvf148k9f41dr96i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.umt_shop_online",
+            "certificate_hash": "a31648f32a893d8cdd0b38c3656f881095d446bd"
+          }
+        },
+        {
+          "client_id": "635045068984-9vhvum5lgm3hguvhgvquad414tn28rac.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS4Q1EkXVgKCTKSN5e9FoC6ypX0FHFV8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "635045068984-9vhvum5lgm3hguvhgvquad414tn28rac.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
